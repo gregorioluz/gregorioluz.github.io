@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gregorioluz.github.io/sitemap.xml
+Sitemap: https://gregorioluz.com/sitemap.xml
